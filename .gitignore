@@ -52,3 +52,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Senhas / Maven ###
+db.properties
+src/modulo21/**/target/
